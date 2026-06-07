@@ -130,10 +130,10 @@ screenshots in `assets/`.)
 
 | Input | Content | Prediction | AI probability |
 |-------|---------|------------|----------------|
-| <img src="assets/example01.png" width="200"> | Photo of a mosque | **Real** | 0.00% |
-| <img src="assets/example02.png" width="200"> | Photo of a monkey | **Real** | 11.44% |
-| <img src="assets/example03.png" width="200"> | Anime/chibi illustration | **AI-generated** | 99.70% |
-| <img src="assets/example04.png" width="200"> | Photo-style fruit image | **AI-generated** | 99.25% |
+| <img src="./assets/example01.png" width="200"> | Photo of a mosque | **Real** | 0.00% |
+| <img src="./assets/example02.png" width="200"> | Photo of a monkey | **Real** | 11.44% |
+| <img src="./assets/example03.png" width="200"> | Anime/chibi illustration | **AI-generated** | 99.70% |
+| <img src="./assets/example04.png" width="200"> | Photo-style fruit image | **AI-generated** | 99.25% |
 
 > The two real photographs are confidently classified as *Real*, while the stylized
 > illustration and the synthetic-looking fruit image are flagged as *AI-generated*.
